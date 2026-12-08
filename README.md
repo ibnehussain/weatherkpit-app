@@ -1,7 +1,7 @@
 # Weather KPIT App
 
 A Flask-based weather dashboard that fetches current weather data by city using the Open-Meteo APIs.
-
+#demo added again
 ## Features
 - Search current weather by city
 - Weather condition icon and description
